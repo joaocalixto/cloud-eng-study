@@ -90,7 +90,7 @@ pip install -r requirements.txt
 3. Click **Select Kernel** (top right) → **Python Environments** → pick **.venv**.
 4. Run the cells in order with **Shift + Enter**. When asked, paste your keys into the hidden boxes.
 
-> **Windows users:** the notebook's `!` lines are Linux/macOS terminal commands (`grep`, `||`, `2>/dev/null`). Use Google Colab (Option A) or run VS Code inside **WSL** (<https://learn.microsoft.com/windows/wsl/install>).
+> **Windows users:** the `s3/` notebook runs on Windows as it is. In the other notebooks, the `!` lines are Linux/macOS terminal commands (`grep`, `||`, `2>/dev/null`): for those, use Google Colab (Option A) or run VS Code inside **WSL** (<https://learn.microsoft.com/windows/wsl/install>).
 
 ### Optional: save your keys once with `aws configure`
 
