@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Concerto de Natal</title>
+<meta name="claude:search" content="A one-page website for a rock and metal band's Christmas concert, made to be hosted as a static site on Amazon S3. It shows a gig-poster header over a dark stage photo-illustration with red spotlights and falling snow, a live countdown to the concert, the setlist of traditional Christmas songs, the band members and the date and place. Like a festive gig flyer or event landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Metal+Mania&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="snow" id="snow" aria-hidden="true"></div>
+
+<header class="band poster" role="banner">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Concerto de Natal 2026</p>
+      <h1><span id="band-name"></span><span class="tag" id="tagline"></span></h1>
+      <p class="when"><b id="when"></b><br><span id="where"></span></p>
+      <div class="count" id="count" aria-live="polite">
+        <div><b id="d">--</b><small>dias</small></div>
+        <div><b id="h">--</b><small>horas</small></div>
+        <div><b id="m">--</b><small>minutos</small></div>
+        <div><b id="s">--</b><small>segundos</small></div>
+      </div>
+    </div>
+
+  </div>
+</header>
+
+<section class="band">
+  <div class="wrap cols">
+    <div>
+      <h2>Alinhamento</h2>
+      <ol class="setlist" id="setlist"></ol>
+      <p class="total" id="total"></p>
+    </div>
+    <div>
+      <h2>A banda</h2>
+      <div class="members" id="members"></div>
+      <p class="note">Os músicos, as músicas e os dados do concerto vêm do ficheiro <code>config.js</code>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band info">
+  <div class="wrap">
+    <h2>Onde e quando</h2>
+    <dl class="facts">
+      <div><dt>Data</dt><dd id="f-date"></dd></div>
+      <div><dt>Hora</dt><dd id="f-time"></dd></div>
+      <div><dt>Local</dt><dd id="f-venue"></dd></div>
+      <div><dt>Entrada</dt><dd id="f-entry"></dd></div>
+    </dl>
+  </div>
+</section>
+
+<footer>Site estático alojado no Amazon S3 · Feito na aula de cloud</footer>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
